@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+
+# UV / build
+.cache_uv/
+.uv_python/
+
+# Local cache & data
+cache/
+scripts/feishu_token.json
+scripts/refurb_mac_bootstrap.json
+
+# Playwright / MCP artifacts
+.playwright-mcp/
+
+# Claude Code local config
+.claude/
+
+# Debug screenshots & snapshots
+*.png
+snapshot*.md
+test_msg.json
